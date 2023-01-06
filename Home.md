@@ -2,7 +2,7 @@ Welcome to the pg-strom-docker wiki!
 
 # Setup Summarys
 
-- Install the RHEL 8.6 or CUDA & MOFED Supported OS.
+- Install the RHEL 8.6, 9.0 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/).
 - Install the [CUDA](https://developer.nvidia.com/cuda-downloads)
 - Install the [MOFED Driver](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/) 
 - Install the Docker Engine or Podman
