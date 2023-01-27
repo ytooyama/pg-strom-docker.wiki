@@ -28,3 +28,4 @@ IMAGE="mypg15-rocky8:latest"
                       --workdir ${WORK_DIR} \
                       --name=cont1 -p 5432:5432 \
                       -itd ${IMAGE}
+]# gds-run-container exec -it cont1 bash
