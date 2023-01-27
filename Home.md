@@ -1,6 +1,6 @@
-Welcome to the pg-strom-docker wiki!
+# Welcome to the pg-strom-docker wiki!
 
-# Setup Summarys
+## Setup Summarys
 
 - Install the RHEL 8.6, 9.0 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/).
 - Install the [CUDA](https://developer.nvidia.com/cuda-downloads).
@@ -12,3 +12,19 @@ Welcome to the pg-strom-docker wiki!
 - (Option) Download the [MagnumIO GDS Tool](https://github.com/NVIDIA/MagnumIO/blob/main/gds/docker/gds-run-container).
 - Trying to run "PG-Strom" in a container.
 - Enjoy!
+
+## gds-run-container Example  
+
+```
+]# cat gds-env.sh
+#!/bin/bash
+WORK_DIR=/data
+GDS_VOLUME=/opt/nvme/test
+IMAGE="mypg15-rocky8:latest"
+
+]# source gds-env.sh 
+]# gds-run-container run --gpus=all --enable-mofed --enable-gds \
+                      --volume ${GDS_VOLUME}:/data:rw \
+                      --workdir ${WORK_DIR} \
+                      --name=cont1 -p 5432:5432 \
+                      -itd ${IMAGE}
