@@ -2,6 +2,7 @@
 
 ## Setup Summarys
 
+- Implement a NVIDIA GPU (Pascal or Later).
 - Install the RHEL 8.6, 9.0 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/).
 - (Option) Install the [MOFED Driver](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/). 
 - Install the [CUDA](https://developer.nvidia.com/cuda-downloads).
