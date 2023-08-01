@@ -3,9 +3,9 @@
 ## Setup Summarys
 
 - Install the RHEL 8.6, 9.0 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/).
+- (Option) Install the [MOFED Driver](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/). 
 - Install the [CUDA](https://developer.nvidia.com/cuda-downloads).
-- Install the [MOFED Driver](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/). 
-- Install the Docker Engine or Podman.
+- Install the [Docker Engine](https://docs.docker.com/engine/install/centos/) .
 - Install the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/overview.html).
 - Building the PG-Strom Container Image.
 - (Option) Setup the NVMe Devices & [PG-Strom Licences](https://heterodb.github.io/pg-strom/install/#heterodb-extra-modules).
@@ -24,7 +24,7 @@ IMAGE="mypg15-rocky8:latest"
 
 ]# source gds-env.sh 
 ]# gds-run-container run --gpus=all --enable-mofed --enable-gds \
-                      --volume ${GDS_VOLUME}:/data:rw \
+                      --volume ${GDS_VOLUME}:/opt/data:rw \
                       --workdir ${WORK_DIR} \
                       --name=cont1 -p 5432:5432 \
                       -itd ${IMAGE}
