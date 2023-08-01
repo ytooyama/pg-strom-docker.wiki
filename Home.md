@@ -13,7 +13,7 @@
 - Trying to run "PG-Strom" in a container.
 - Enjoy!
 
-## How to Usethe gds-run-container  
+## How to Use the gds-run-container  
 
 ```
 ]# cat gds-env.sh
