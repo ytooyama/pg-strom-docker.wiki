@@ -2,7 +2,7 @@
 
 ## Setup Summarys
 
-|-|without GDS(OSS)|with GDS(OSS)|
+|-|without GDS(OSS)|with GDS(Prod)|
 |---|---|---|
 |[PG-Strom Licences](https://heterodb.github.io/pg-strom/install/#heterodb-extra-modules)|no|yes|
 |Implement a NVIDIA GPU (Pascal or Later)|yes|yes|
