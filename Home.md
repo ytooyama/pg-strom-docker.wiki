@@ -19,6 +19,9 @@ Let's Enjoy running PG-Strom in containers!
 
 ## How to Use the gds-run-container  
 
+- Clone the [MagnumIO GDS Tool](https://github.com/NVIDIA/MagnumIO/blob/main/gds/docker/gds-run-container)
+- And Run...
+
 ```
 ]# cat gds-env.sh
 #!/bin/bash
