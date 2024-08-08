@@ -1,6 +1,6 @@
 # Welcome to the pg-strom-docker wiki!
 
-## Setup Summarys
+## Setup Summary
 
 |-|without GDS(OSS)|with GDS(Prod)|
 |---|---|---|
