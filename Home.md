@@ -5,8 +5,8 @@
 |-|without GDS(OSS)|with GDS(Prod)|
 |---|---|---|
 |[PG-Strom Licences](https://heterodb.github.io/pg-strom/install/#heterodb-extra-modules)|no|yes|
-|Implement a NVIDIA GPU (Pascal or Later)|yes|yes|
-|Install the RHEL 8.6, 9.0 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/)|yes|yes|
+|Implement a NVIDIA GPU (Turing or Later)|yes|yes|
+|Install the RHEL 8.10, 9.6 or [CUDA Supported OS](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) & [MOFED Supported OS](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/)|yes|yes|
 |Install the [MOFED Driver](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/)|no|yes|
 |Install the [CUDA](https://developer.nvidia.com/cuda-downloads)|yes|yes|
 |Install the [Docker Engine](https://docs.docker.com/engine/install/centos/)|yes|yes|
